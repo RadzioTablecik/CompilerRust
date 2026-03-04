@@ -1,0 +1,17 @@
+[package]
+name = "CompilerS"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+lalrpop-util = { version = "0.22.2", features = ["lexer", "unicode"] }
+
+[build-dependencies]
+lalrpop = "0.22.2"
+
+[[bin]]
+name = "Compiler"
+path = "src/main.rs"
+
+[lints.rust]
+warnings = "allow"
