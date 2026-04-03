@@ -1,0 +1,25 @@
+READ
+SWP b
+READ
+SWP c
+RST d
+SWP c
+JZERO 21
+SWP c
+SWP c
+SHR a
+SHL a
+SWP e
+SWP c
+SUB e
+JZERO 18
+SWP d
+ADD b
+SWP d
+SHL b
+SHR c
+SWP c
+JUMP 5
+SWP d
+WRITE
+HALT
